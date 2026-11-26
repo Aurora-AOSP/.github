@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src=".github/blob/main/profile/Sky.png" width="100%" alt="Aurora AOSP" />
+  <img src="https://github.com/Aurora-AOSP/.github/blob/main/profile/Sky.png" width="100%" alt="Aurora AOSP" />
 
   <br />
 
