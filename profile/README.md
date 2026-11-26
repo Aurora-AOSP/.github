@@ -4,7 +4,7 @@
 
   <br />
 
-  <h1>✦ AURORA ✦</h1>
+  <h1> AURORA </h1>
 
   <h3>ANDROID OPEN SOURCE PROJECT</h3>
 
