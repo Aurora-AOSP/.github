@@ -1,8 +1,19 @@
 <div align="center">
 
-![Aurora AOSP Banner](https://github.com/Aurora-AOSP/.github/blob/main/profile/Sky.png)
+  <img src=".github/blob/main/profile/Sky.png" width="100%" alt="Aurora AOSP" />
 
-**Building AOSPs with a better look!.**
+  <br />
 
+  <h1>✦ AURORA ✦</h1>
+
+  <h3>ANDROID OPEN SOURCE PROJECT</h3>
+
+  <p>
+    <i>A different light. A new experience.</i>
+  </p>
+
+  <p>
+    <sub>Open source · Community driven · Built with passion</sub>
+  </p>
 
 </div>
